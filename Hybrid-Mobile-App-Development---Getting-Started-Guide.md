@@ -20,8 +20,8 @@ Demo Steps as follows.
 
 1. Create a cordova project ([Create guide](http://cordova.apache.org/docs/en/4.0.0/guide_cli_index.md.html))  
 1.1 cordova create codecamp com.codecamp.hybrid "Hybrid Codecamp"  
-1.2 nsbm-codecamp - specifies a directory to be generated for your project  
-1.3 com.codecamp.nsbm - provides your project with a reverse domain-style identifier  
+1.2 codecamp - specifies a directory to be generated for your project  
+1.3 com.codecamp.hybrid - provides your project with a reverse domain-style identifier  
 1.4 "Hybrid Codecamp" - application's display title  
   
 2. Add platform: cordova platform add android
