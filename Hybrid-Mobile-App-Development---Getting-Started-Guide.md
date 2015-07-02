@@ -5,7 +5,7 @@ Demo Steps as follows.
 1. Set up Cordova on your PC. ([Apache Cordova Documentation - Starter Guide](http://cordova.apache.org/docs/en/3.6.0/guide_cli_index.md.html#The%20Command-Line%20Interface))   
 1.1 Download and install Node.js. [Download](https://nodejs.org/)  
 1.2 Download and install a git client, if you don't already have one.  
-1.3 Install the cordova module using npm utility of Node.js.  
+1.3 Install the cordova module using npm utility of Node.js.  (npm install -g cordova)
 1.4 Add the npm directory to your PATH in order to invoke globally installed npm modules.  
 1.5 Success - you should be able to run cordova on the command line with no arguments and it should print help text.  
 
