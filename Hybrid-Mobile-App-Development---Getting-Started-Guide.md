@@ -65,7 +65,7 @@ keytool -genkey -v -keystore hybridday-nsbm.keystore -alias hybridday-nsbm -keya
 Keystore Password: hybridday-nsbm
 Key Password: hybridday-nsbm
 
-### STEP 7 - Publish to Google Play
+### STEP 7 - Release
 
 1. Create a Google Developer Account ([Go](https://play.google.com/apps/publish/signup/))  
 2. Build the app - release version  
