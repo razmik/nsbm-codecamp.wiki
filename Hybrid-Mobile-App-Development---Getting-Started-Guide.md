@@ -24,7 +24,7 @@ Demo Steps as follows.
 1.3 com.codecamp.hybrid - provides your project with a reverse domain-style identifier  
 1.4 "Hybrid Codecamp" - application's display title  
   
-2. Add platform: cordova platform add android
+2. Add platform: cordova platform add android (To do this you need to move into codecamp folder. i.e cd codecamp)
 
 ### STEP 2 - jQuery Mobile
 
